@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hand-drawn explainer videos by Jimin Lee</title>
-<meta name="description" content="Short 2D explainers with original characters, script, voice and captions. Watch the 30-second demo.">
-<meta property="og:title" content="Hand-drawn explainer videos">
-<meta property="og:description" content="Watch the 30-second demo.">
-<meta property="og:image" content="https://takixzsx.github.io/explainer/poster.jpg">
+<title>A short video for your chimney business, $50</title>
+<meta name="description" content="A 24-second drawn video that shows customers why chimneys need a yearly check, with your shop name and phone number at the end.">
+<meta property="og:title" content="A short video for your chimney business, $50">
+<meta property="og:description" content="Your shop name and phone number at the end.">
+<meta property="og:image" content="https://takixzsx.github.io/explainer/chimney.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
@@ -16,66 +16,65 @@
 *{box-sizing:border-box;margin:0}
 body{background:var(--night);color:var(--paper);font:400 1.0625rem/1.6 "Nunito Sans",system-ui,sans-serif}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-h1,h2,.lab{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.1;text-wrap:balance}
+h1,h2{font-family:"Baloo 2",system-ui,sans-serif;font-weight:700;line-height:1.1;text-wrap:balance}
 header.wrap{padding-top:56px;padding-bottom:28px}
-h1{font-size:clamp(2.1rem,5.6vw,3.9rem);font-weight:700;max-width:16ch}
-header p{margin-top:14px;max-width:52ch;color:var(--soft)}
+h1{font-size:clamp(2.1rem,5.6vw,3.7rem);max-width:17ch}
+header p{margin-top:14px;max-width:54ch;color:var(--soft)}
 video{display:block;width:100%;aspect-ratio:16/9;background:var(--ink);border:4px solid var(--ink);border-radius:18px}
-section{padding:64px 0 0}
-h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:700;margin-bottom:22px}
-.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 24px}
-.shots img{display:block;width:100%;height:auto;border:3px solid var(--ink);border-radius:14px}
-.shots figcaption{margin-top:10px;color:var(--soft)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+section{padding-top:72px}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+figure img{display:block;width:100%;height:auto;border:3px solid var(--ink);border-radius:14px}
 dl{display:grid;gap:14px}
 dt{font-weight:700}
-dd{margin:0;color:var(--soft)}
-footer{margin-top:72px;background:var(--deep);padding:44px 0 56px}
+dd{color:var(--soft)}
+dd a{color:var(--moon)}
+.s{color:var(--soft);margin:-8px 0 22px;max-width:56ch}
+footer{margin-top:80px;background:var(--deep);padding:44px 0 56px}
 footer a{color:var(--moon);font:700 clamp(1.25rem,4vw,1.9rem)/1.2 "Baloo 2",sans-serif;overflow-wrap:anywhere}
-footer a:focus-visible,video:focus-visible{outline:3px solid var(--moon);outline-offset:4px}
-footer p{color:var(--soft);margin-top:12px;max-width:60ch}
-@media(max-width:700px){.two{grid-template-columns:1fr;gap:40px}.shots{gap:20px 14px}header.wrap{padding-top:36px}section{padding-top:48px}}
-@media(max-width:460px){.shots{grid-template-columns:1fr}}
+a:focus-visible,video:focus-visible{outline:3px solid var(--moon);outline-offset:4px}
+footer p{color:var(--soft);margin-top:12px}
+@media(max-width:700px){.two{grid-template-columns:1fr;gap:28px}header.wrap{padding-top:36px}section{padding-top:52px}}
 </style>
 </head>
 <body>
 <header class="wrap">
-<h1>Hard topics, drawn so people get them.</h1>
-<p>I'm Jimin Lee, in South Korea. I make short 2D explainer videos with original characters and a bit of humor. This demo is 30 seconds long.</p>
+<h1>Show customers why it matters. $50.</h1>
+<p>A 24-second video for your chimney business, with your name, phone number and website at the end. Put it on your homepage or Facebook page.</p>
 </header>
 <main class="wrap">
-<video controls playsinline preload="metadata" poster="poster.jpg" src="demo.mp4" aria-label="30-second demo of a hand-drawn explainer video, with captions on screen"></video>
-<section>
-<h2>From the demo</h2>
-<div class="shots">
-<figure><img src="customer.jpg" width="960" height="540" loading="lazy" alt="A customer on the phone shouting: I still don't get it"><figcaption>Open on the problem</figcaption></figure>
-<figure><img src="lawn.jpg" width="960" height="540" loading="lazy" alt="A character standing in a field with a sign that says Ear lawn"><figcaption>Hair cells in the ear, shown as a lawn</figcaption></figure>
-<figure><img src="bug.jpg" width="960" height="540" loading="lazy" alt="A slipper raised over the dotted outline of a missing mosquito"><figcaption>A joke that keeps the point</figcaption></figure>
-<figure><img src="script.jpg" width="960" height="540" loading="lazy" alt="A character pointing at a script listing five scenes"><figcaption>Script first, then drawing</figcaption></figure>
+<video controls playsinline preload="metadata" poster="chimney.jpg" src="chimney.mp4" aria-label="24-second chimney sweep video with captions on screen"></video>
+<section class="two">
+<figure><img src="sign.jpg" width="960" height="540" loading="lazy" alt="Closing scene: a sign with space for a shop name, phone number and website"></figure>
+<div>
+<h2>What's in the $50</h2>
+<dl>
+<div><dt>Your details</dt><dd>Shop name, phone and website on the closing sign.</dd></div>
+<div><dt>A finished MP4</dt><dd>1920×1080 with voice-over, sound and captions. Yours to use on your site and social pages.</dd></div>
+<div><dt>You see it first</dt><dd>I send your version with a small "sample" mark. Pay only if you want to keep it.</dd></div>
+</dl>
 </div>
 </section>
 <section class="two">
 <div>
-<h2>What you get</h2>
+<h2>Good to know</h2>
 <dl>
-<div><dt>Script</dt><dd>You approve it before anything is drawn.</dd></div>
-<div><dt>Animation</dt><dd>1920×1080 at 60 fps, characters made for your video.</dd></div>
-<div><dt>Sound</dt><dd>Voice-over, sound effects and captions.</dd></div>
+<div><dt>Shared story, your ending</dt><dd>Other chimney shops can buy the same story with their own details. A story made only for you costs more.</dd></div>
+<div><dt>How it's made</dt><dd>I draw it with my own animation code and AI tools. The voice is AI-generated.</dd></div>
+<div><dt>Where the facts come from</dt><dd>The yearly check and the creosote facts follow the <a href="https://csia.org/faq.html">Chimney Safety Institute of America</a>.</dd></div>
 </dl>
 </div>
-<div>
-<h2>How I make it</h2>
-<dl>
-<div><dt>My own 2D rig</dt><dd>Scenes are drawn and moved with code I run, so fixes to text, color and timing are quick.</dd></div>
-<div><dt>AI tools</dt><dd>I use them in production, and the voice-over is AI-generated. You can supply your own voice track.</dd></div>
-<div><dt>Original art</dt><dd>I don't copy existing characters, logos or brand mascots.</dd></div>
-</dl>
-</div>
+<figure><img src="house.jpg" width="960" height="540" loading="lazy" alt="Cutaway house: a chimney fire burns while a person reads on the sofa"></figure>
+</section>
+<section>
+<h2>Not a chimney business?</h2>
+<p class="s">This is another video in the same style. Tell me your trade and I'll tell you what I'd draw.</p>
+<video controls playsinline preload="none" poster="poster.jpg" src="demo.mp4" aria-label="30-second demo with captions on screen"></video>
 </section>
 </main>
 <footer><div class="wrap">
 <a href="mailto:takixzsx@gmail.com">takixzsx@gmail.com</a>
-<p>Tell me the topic, who will watch it, and the length you need.</p>
+<p>Send your shop name, phone number and website. Jimin Lee, South Korea.</p>
 </div></footer>
 </body>
 </html>
